@@ -1,5 +1,9 @@
 # Wellspent
 
+## Contributors
+
+- [@algvi](https://github.com/algvi)
+
 ## Local Postgres setup
 
 1. Start PostgreSQL (requires Docker; on Mac without Docker Desktop use [Colima](https://github.com/abiosoft/colima)):
